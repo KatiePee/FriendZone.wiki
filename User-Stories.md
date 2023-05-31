@@ -94,7 +94,7 @@ Welcome to the FriendZone wiki!
 * As a logged in user, I should be able to leave a comment on a post, I should be able to leave multiple comments if I want to and I should be able to comment on my own posts or other users' posts.
 * At the bottom of the comments section for each post I should see a comment input with the placeholder text: “Write a comment…” prompting me to leave my comment there.
 * I should be able to submit my comment by pressing enter or clicking the submit button, submit button should be disabled when the input field is left empty. 
-* ###BONUS - Create A Comment
+* ### Bonus - Create A Comment
 * When I click the “Comment” button in the post bar my focus is brought to the comment input. 
 * When I click the “Reply” link I should be able to leave a nested comment in reply to the author of the comment.
 * Reply Comments / nested comments 
