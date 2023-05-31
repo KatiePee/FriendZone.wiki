@@ -78,7 +78,7 @@ Welcome to the FriendZone wiki!
 * Once I finish deleting my post I should be directed to the top of my feed.
 
 
-## Comments
+## ✏️ Comments
 
 ### Read - Comments
 
