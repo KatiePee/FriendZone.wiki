@@ -1,5 +1,5 @@
 Welcome to the FriendZone wiki!
-## Users
+## 🙎‍♀️ Users
 
 ### Sign Up
 * As an unregistered and unauthorized user, I should be able to sign up for an account.
@@ -32,7 +32,7 @@ Welcome to the FriendZone wiki!
 * I want to be able to log out from any page
 
 
-## Posts
+## 📜 Posts
 
 ### Read - Posts
 
@@ -115,7 +115,7 @@ Welcome to the FriendZone wiki!
 * Once I finish deleting my comment I should post as it was without my comment.
 
 
-## Likes
+## ❤️ Likes
 * As a logged in user, I should be able to like and unlike a post
 * The total likes should be shown on the post
 * ### Bonus - Likes
@@ -124,7 +124,7 @@ Welcome to the FriendZone wiki!
 	* Hover over the likes and see the friends who liked it.
 
 
-## Forced Friends
+## 💃 Forced Friends
 
 ### Create - Add a Friend
 
