@@ -1,5 +1,3 @@
-# MVP List
-
 FriendZone, a Facebook clone, is a website for users to connect with friends, make posts, and like and comment on other users’ posts. 
 
 ## 1. New account creation, log in, log out, and guest/demo login
