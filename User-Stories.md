@@ -39,17 +39,17 @@ Welcome to the FriendZone wiki!
 * As a logged in, authenticated user, I should be able to see my Newsfeed Homepage populated with the posts made by my friends.
 * As a logged in, authenticated user, I should be able to see my Timeline User Profile Page populated with all of the posts I have made 
 * In each post I should see:
-	* The Post author and date
-* The posts content and associated images
-* The post’s total number of likes
-* The mutual friends that liked post **
-* The post’s total comments 
-* The like/ comment/ share bar
-* A selection of comments with associated comment-likes
-* A view more comments option that expands the comment section of the post
-* If there are no reactions or comments I should not see anything there
-* I should be able to click on the users name and be redirected to that Users profile page
-* When I click on comments a modal of the post pops up and shows more comments.
+ * The Post author and date
+ * The posts content and associated images
+ * The post’s total number of likes
+ * The mutual friends that liked post **
+ * The post’s total comments 
+ * The like/ comment/ share bar
+ * A selection of comments with associated comment-likes
+ * A view more comments option that expands the comment section of the post
+ * If there are no reactions or comments I should not see anything there
+ * I should be able to click on the users name and be redirected to that Users profile page
+ * When I click on comments a modal of the post pops up and shows more comments.
 
 
 ### Create - Post
