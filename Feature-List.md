@@ -10,8 +10,8 @@ FriendZone, a Facebook clone, is a website for users to connect with friends, ma
 
 ## 📜 Posts
 
-* Logged in users can see their own posts and friends' posts from the homepage.
-* Logged in users can see all posts a user has made from their profile page.
+* Logged in users can see their own posts and friends' posts on the homepage.
+* Logged in users can see all posts a user has made on a user's profile page.
 * Logged in users can make posts from the home page.
 * Logged in users can edit and delete their own posts.
 
