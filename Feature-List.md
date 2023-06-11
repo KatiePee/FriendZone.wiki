@@ -5,18 +5,19 @@ FriendZone, a Facebook clone, is a website for users to connect with friends, ma
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users must be logged in to view, like, and comment on posts. 
-* Logged in users are directed to their timeline which displays posts from their friends.
+* Logged in users are directed to their timeline which displays posts from themselves and their friends.
 * Logged out users are directed to the landing page where they can sign up or log in. 
 
 ## 📜 Posts
 
-* Logged in users can see all posts.
-* Logged in users can make posts.
+* Logged in users can see their own posts and friends' posts from the homepage.
+* Logged in users can see all posts a user has made from their profile page.
+* Logged in users can make posts from the home page.
 * Logged in users can edit and delete their own posts.
 
 ## ✏️ Comments
 
-* Logged in users can see comments on all posts.
+* Logged in users can see comments on all visible posts.
 * Logged in users can post comments on posts, including their own.
 * Logged in users can edit and delete their own comments.
 
@@ -24,7 +25,7 @@ FriendZone, a Facebook clone, is a website for users to connect with friends, ma
 
 * Logged in users can see how many users have liked a post or comment.
 * Logged in users can like posts and comments, including their own.
-* Logged in users can remove their own like from posts and comments
+* Logged in users can remove their own like from posts and comments.
 
 ## 💃 Forced Friends
 
