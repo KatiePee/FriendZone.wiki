@@ -52,7 +52,6 @@ Welcome to the FriendZone wiki!
 * As a logged in, authenticated user, I should see a create post section at the top of my Newsfeed Homepage, that opens a modal to create a post.
 * The post form should not submit until I enter some form of content.
 * I should be able to make a new post with words and include images if I want to.
-* I should be able to make a new post with no words and just an image.
 * Once I post my post I should see it at the top of my newsfeed or timeline and it should be accessible on my friends newsfeeds. 
 
 ### Update - Post
